@@ -175,9 +175,7 @@ print(f'Actual class for sample input: {iris.target_names[y_test[5].item()]}')
 <img width="550" height="227" alt="image" src="https://github.com/user-attachments/assets/59f1b7fd-5a9f-40bc-bfba-4ee54944f4de" />
 
 
-### New Sample Data Prediction
-
-<img width="2170" height="725" alt="Terminal Output_ Setosa Classification" src="https://github.com/user-attachments/assets/2aeb4c51-5270-40b6-9e6e-f82a3bcc2d84" />
+/>
 
 ## RESULT
 Thus, a neural network classification model was successfully developed and trained using PyTorch
